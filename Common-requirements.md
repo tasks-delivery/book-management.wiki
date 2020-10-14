@@ -7,4 +7,7 @@
 2. It is possible to logout from the system
 
 # Languages
-The English language should be supported by the system.
+The English language should be supported
+
+# Browsers
+The Chrome and Firefox browsers should be supported
