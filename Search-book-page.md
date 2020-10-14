@@ -10,4 +10,4 @@
 3. The Search book page should have header, that described in common requirements https://github.com/tasks-delivery/book-management/wiki/Common-requirements
 
 # Link to design: 
-https://marvelapp.com/aaiee8h/screen/51106722/handoff
+https://marvelapp.com/project/5228627/screen/73378781
