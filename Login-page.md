@@ -1,9 +1,11 @@
-# Dish 0.0.1
-[ss](http://prntscr.com/uy04ik)
+# Login page
+
+![](https://github.com/tasks-delivery/book-management/blob/main/login_page.png)
 
 
-![default](https://user-images.githubusercontent.com/25455982/49662572-461cdf80-fa5d-11e8-8480-bedf2168bf20.png) ![default](https://user-images.githubusercontent.com/25455982/49662551-343b3c80-fa5d-11e8-8308-354dc18ad216.png)
+# Acceptance criteria:
 
+1. It is possible to join into book management platform
 
-Link to design: 
+# Link to design: 
 https://marvelapp.com/aaiee8h/screen/51106722/handoff
