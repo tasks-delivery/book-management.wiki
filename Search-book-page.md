@@ -6,7 +6,7 @@
 # Acceptance criteria:
 
 1. It is possible to filter a book by category, name, or category with a name.
-2. It is possible to understand that book is available or not at this moment.
+2. It is possible to understand that book is available or not at this moment by icons in the availability column.
 3. The Search book page should have header, that described in common requirements https://github.com/tasks-delivery/book-management/wiki/Common-requirements
 
 # Link to design: 
