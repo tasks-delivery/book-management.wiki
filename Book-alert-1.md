@@ -6,5 +6,3 @@
 
 # Link to design: 
 https://marvelapp.com/prototype/6b86ded/screen/73675394/handoff
-
-# Link to requirements:
