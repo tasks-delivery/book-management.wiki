@@ -1,6 +1,8 @@
-# Acceptance criteria:
+# Book alert 1:
 
 ![изображение](https://user-images.githubusercontent.com/25455982/98043869-06242a00-1e37-11eb-8e3c-e1beef756069.png)
+
+# Acceptance criteria:
 
 1. It is not possible to remove book with user.
 
