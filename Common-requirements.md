@@ -11,3 +11,13 @@ The English language should be supported
 
 # Browsers
 The Chrome and Firefox browsers should be supported
+
+# Roles
+The Book Management Platform should have Admin and User roles.
+
+| | Admin| User|
+| :-----------| :-------: | :--------|
+| Add book and user| + | - |
+| Edit book and user| + | - |
+| Remove book and user| +| - |
+| Search book| +  | + |
