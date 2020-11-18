@@ -1,5 +1,7 @@
 # Add book
-![](https://github.com/tasks-delivery/book-management/blob/develop/add_book.png)
+
+![изображение](https://user-images.githubusercontent.com/25455982/99585205-128fb180-29f7-11eb-8ac1-f49f1e8fba92.png)
+
 # Acceptance criteria:
 
 1. It is possible to add a book to the system.
