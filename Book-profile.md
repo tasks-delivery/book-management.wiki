@@ -10,7 +10,9 @@
 - Fantasy
 - Science fiction
 - Dictionary
+
 It is not the final category list, in the future will be added more.
+
 3. It is possible to save changes of book without a first name and last name.
 4. The user should understand how to work with the form by a description in hints.
 5. The user should be redirected by the system to the Search page after submitting the form.
