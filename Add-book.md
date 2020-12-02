@@ -16,6 +16,7 @@ It is not the final category list, in the future will be added more.
 5. The user should be redirected by the system to the Search page after submitting the form.
 6. System should not have a book with the same name and category.
 7. The Add book page should have a header, that described in common requirements https://github.com/tasks-delivery/book-management/wiki/Common-requirements
+8. Book should have one or more authors
 
 # Link to design: 
 https://marvelapp.com/prototype/6b86ded/screen/73379233/handoff
