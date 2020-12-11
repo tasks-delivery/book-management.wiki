@@ -1,6 +1,6 @@
 # Login page
 
-![](https://github.com/tasks-delivery/book-management/blob/main/login_page.png)
+![image](https://user-images.githubusercontent.com/25455982/101910368-e3bcc380-3bcf-11eb-98cd-217dca8ded35.png)
 
 
 # Acceptance criteria:
