@@ -7,5 +7,5 @@ The following hints should be visible on the About page
 
 # Acceptance criteria:
 
-1. It is possible to join into book management platform, after join user should be redirected to the Search page.
-2. Login and password cannot be empty
+1. Each hint can be expanded or collapse
+2. The About page should have a header, that described in common requirements https://github.com/tasks-delivery/book-management/wiki/Common-requirements
