@@ -1,7 +1,6 @@
 # Login page
 
-![image](https://user-images.githubusercontent.com/25455982/101910368-e3bcc380-3bcf-11eb-98cd-217dca8ded35.png)
-
+![изображение](https://user-images.githubusercontent.com/25455982/101922295-f68ac480-3bde-11eb-9911-f0b93edb1a27.png)
 
 # Acceptance criteria:
 
