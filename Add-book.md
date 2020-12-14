@@ -17,6 +17,7 @@ It is not the final category list, in the future will be added more.
 6. System should not have a book with the same name and category.
 7. The Add book page should have a header, that described in common requirements https://github.com/tasks-delivery/book-management/wiki/Common-requirements
 8. Book should have one or more authors
+9. It is not possible to add book without name or category. The message 'Field is required' should be visible, or 'Book category is required'
 
 # Link to design: 
 https://marvelapp.com/prototype/6b86ded/screen/73379233/handoff
