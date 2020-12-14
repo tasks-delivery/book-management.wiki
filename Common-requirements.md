@@ -21,3 +21,5 @@ The Book Management Platform should have Admin and User roles.
 | Edit book and user| + | - |
 | Remove book and user| +| - |
 | Search book| +  | + |
+| About| +  | + |
+| Contact us| +  | + |
